@@ -1,0 +1,5 @@
+* text=auto eol=lf
+/screenshots export-ignore
+/demo export-ignore
+/project.godot export-ignore
+/README.md export-ignore
